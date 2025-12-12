@@ -161,7 +161,7 @@ describe('IdeaGenerator', () => {
     });
   });
 
-  // Feature: mashup-maker, Property 2: Complete App Idea Structure
+  // Feature: gyon, Property 2: Complete App Idea Structure
   // Validates: Requirements 1.3, 1.5
   describe('Property: Complete App Idea Structure', () => {
     it('should generate complete app idea structure for any set of three APIs', async () => {

@@ -51,7 +51,7 @@ export const GenerationPage: React.FC<GenerationPageProps> = ({
             <div className="logo-icon">
               <DiceIcon size={32} color="#2ecc70" />
             </div>
-            <h1 className="logo-title">API Roulette</h1>
+            <h1 className="logo-title">Gyon</h1>
           </div>
           <button className="back-button" onClick={onBack}>
             <ArrowLeftIcon size={20} />

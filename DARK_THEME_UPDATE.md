@@ -118,7 +118,7 @@ New `.ai-assistant-btn` class:
 - ❌ Login button (non-functional)
 - ❌ Generic footer
 - ❌ Limited navigation
-- ❌ "API Roulette" copyright
+- ❌ "Gyon" copyright
 
 ### After:
 - ✅ Dark theme (#0f1419 background)

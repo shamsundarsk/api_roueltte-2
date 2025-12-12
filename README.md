@@ -1,6 +1,6 @@
 these where the error from the console
 
-# Mashup Maker
+# Gyon
 
 A developer tool that generates unique application concepts by randomly combining three APIs from a curated registry. The system produces complete app ideas with code scaffolding, UI layout suggestions, and downloadable starter projects.
 
@@ -29,7 +29,7 @@ Perfect for developers, students, and hackathon participants who need rapid idea
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd mashup-maker
+cd gyon
 ```
 
 2. Set up the backend:
@@ -52,11 +52,23 @@ npm run dev
 
 4. Open your browser to `http://localhost:5173`
 
-The backend server will run on `http://localhost:3000`
+The backend server will run on `http://localhost:3002`
+
+## 🎨 New Landing Page
+
+Gyon now features a stunning new landing page with:
+
+- **Modern Dark Theme**: Deep green/black aesthetic with neon accents
+- **Interactive Elements**: Animated API icons and build simulation
+- **Responsive Design**: Mobile-first approach with Tailwind CSS
+- **"Hare & Turtle" Philosophy**: Showcasing speed + stability
+- **Direct Integration**: "Start Building" buttons link to the main app
+
+The landing page replaces the old simple interface and provides an engaging entry point for new users.
 
 ## AI Project Assistant 🤖
 
-Mashup Maker includes an intelligent AI chatbot that helps you understand and work with your downloaded projects.
+Gyon includes an intelligent AI chatbot that helps you understand and work with your downloaded projects.
 
 ### Features
 
@@ -70,16 +82,20 @@ The AI assistant can help you with:
 
 ### Setup
 
-To enable the AI chatbot, add your API key to `backend/.env`:
+Gyon includes an intelligent AI chatbot powered by Ollama (local LLM) that helps you understand and work with your downloaded projects.
 
-```env
-# AI Chatbot Configuration
-AI_API_KEY=your_openai_api_key_here
-AI_MODEL=gpt-4
-AI_API_URL=https://api.openai.com/v1/chat/completions
+To enable the AI chatbot, make sure Ollama is installed and running:
+
+```bash
+# Install Ollama (macOS)
+brew install ollama
+
+# Pull the model
+ollama pull llama3
+
+# Start Ollama server
+ollama serve
 ```
-
-Get your OpenAI API key from [platform.openai.com](https://platform.openai.com/api-keys)
 
 ### Usage
 
@@ -106,7 +122,7 @@ For instant answers without AI processing, use the quick help buttons:
 This is a monorepo containing both backend and frontend applications:
 
 ```
-mashup-maker/
+gyon/
 ├── backend/                    # Node.js/Express backend with TypeScript
 │   ├── src/
 │   │   ├── __tests__/         # Test files

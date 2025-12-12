@@ -1,7 +1,7 @@
 {
-  "name": "mashup-maker-backend",
+  "name": "gyon-backend",
   "version": "1.0.0",
-  "description": "Backend for Mashup Maker - API combination generator",
+  "description": "Backend for Gyon - API combination generator",
   "main": "dist/server.js",
   "scripts": {
     "dev": "ts-node-dev --respawn --transpile-only src/server.ts",

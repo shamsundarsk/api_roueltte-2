@@ -166,4 +166,4 @@ curl http://localhost:3000/api/idea
 - [ ] Streaming responses for real-time feedback
 
 ## License
-Part of API Roulette project
+Part of Gyon project

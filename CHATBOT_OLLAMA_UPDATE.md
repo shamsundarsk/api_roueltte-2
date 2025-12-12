@@ -253,4 +253,4 @@ Just run `ollama serve` and you're ready to go!
 
 **Status**: ✅ **COMPLETE**
 
-The chatbot is now fully powered by Ollama and ready to help users with their API Roulette projects!
+The chatbot is now fully powered by Ollama and ready to help users with their Gyon projects!

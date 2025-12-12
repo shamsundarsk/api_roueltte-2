@@ -248,7 +248,7 @@ To test the new features:
 
 ## 🎉 Conclusion
 
-Your Mashup Maker now has:
+Your Gyon now has:
 - A truly professional, designer-quality UI
 - An interactive HTML landing page in every download
 - A complete, maintainable design system

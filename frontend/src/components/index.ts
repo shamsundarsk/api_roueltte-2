@@ -21,3 +21,4 @@ export { default as CodeEditorPage } from './CodeEditorPage';
 export { ThemeToggle } from './ThemeToggle';
 export { UserPreferencesPanel } from './UserPreferencesPanel';
 export { OnboardingTour, useOnboarding } from './OnboardingTour';
+export { LandingPage } from './LandingPage';
